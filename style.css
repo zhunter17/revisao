@@ -1,0 +1,51 @@
+#cabeça {
+    text-align: center;
+}
+
+.postagem {
+    padding: 10px;
+    border-radius: 10px;
+    margin: 20px;
+    width: 260px;
+}
+
+.foto {
+    padding: 10px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.pé {
+    text-align: center;
+}
+
+.inicio{
+    text-align: center;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+form{
+    background-color: white;
+    padding: 10PX;
+    margin: 20px;
+}
